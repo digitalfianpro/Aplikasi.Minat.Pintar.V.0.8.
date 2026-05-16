@@ -1,0 +1,1 @@
+# Aplikasi.Minat.Pintar.V.0.8.
